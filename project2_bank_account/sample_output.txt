@@ -1,0 +1,55 @@
+=== Bank Account Manager ===
+
+Setting up Account 1...
+Account holder name: Alice Johnson
+Account number: 1001
+Initial deposit (R): 5000.00
+
+Setting up Account 2...
+Account holder name: Bob Williams
+Account number: 1002
+Initial deposit (R): 3000.00
+
+Accounts created successfully!
+
+=== Transaction Menu ===
+1. Deposit to Account 1
+2. Deposit to Account 2
+3. Withdraw from Account 1
+4. Withdraw from Account 2
+5. Display all accounts
+6. Transfer funds
+0. Exit
+
+Choice: 1
+Amount to deposit (R): 500.00
+Deposit successful!
+
+Choice: 3
+Amount to withdraw (R): 200.00
+Withdrawal successful!
+
+Choice: 6
+Transfer from account (1 or 2): 1
+Transfer to account (1 or 2): 2
+Amount to transfer (R): 1000.00
+Withdrawal successful!
+Deposit successful!
+Transfer successful!
+
+Choice: 5
+
+=== Account Summary ===
+
+Account 1:
+  Holder: Alice Johnson
+  Account Number: 1001
+  Balance: R4300
+
+Account 2:
+  Holder: Bob Williams
+  Account Number: 1002
+  Balance: R4000
+
+Choice: 0
+Thank you for banking with us!

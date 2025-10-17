@@ -1,0 +1,38 @@
+=== Student Record System ===
+
+Enter details for student 1:
+Name: John Smith
+Student Number: 12345678
+Mark (0-100): 78.5
+
+Enter details for student 2:
+Name: Sarah Jones
+Student Number: 87654321
+Mark (0-100): 92.0
+
+Enter details for student 3:
+Name: Mike Chen
+Student Number: 23456789
+Mark (0-100): 85.5
+
+=== Student Records ===
+
+Student 1:
+  Name: John Smith
+  Student Number: 12345678
+  Mark: 78.5%
+
+Student 2:
+  Name: Sarah Jones
+  Student Number: 87654321
+  Mark: 92.0%
+
+Student 3:
+  Name: Mike Chen
+  Student Number: 23456789
+  Mark: 85.5%
+
+=== Statistics ===
+Average mark: 85.3333%
+Highest mark: 92% (Sarah Jones)
+Lowest mark: 78.5% (John Smith)
